@@ -7,3 +7,11 @@ I thought I would use this area to explain a few things about the design of ever
 2. You may have noticed that all the database tables start with 'sw_'. This is necessary for my implementation of this project online, as my host allows only a certain number of databases, and I'm near that limit.
 
 3. I am not opposed to using classes in PHP to help manage things. But I don't want to use classes just for the sake of having them. They can sometimes add complexity with no real benefits. If there is a benefit to having them, in whatever context, I am open to the suggestion.
+
+## How the map generation code works ##
+
+The maps in this game are generated completely by code.  Map generation is something I really struggled with when working on Vesuvius, but came up with this routine while working on DanIdle.
+
+It works like this: a series of biome points are generated, and given a random location & biome type. This starting point is added to a list of spots for that biome. Then, loop through all the biome points repeatedly. In this loop, we will pick a random existing spot from our list, and attempt to expand this biome in any direction from this location. If it is successful, that new location is added to our spots list. If everywhere around this spot has already been given a biome, that spot is deleted from the list.  This loop continues until all the biomes have run out of spots, where the map will be completely filled in.
+
+This leaves you with a kind of clustered effect. The size of the clusters can be adjusted; my code is set to have a fixed cluster density for any size of world map.
