@@ -1,5 +1,6 @@
 Welcome to the Settlers & Warlords wiki!
 
+This wiki will be divided into 3 sections: [[players]] (everything players need to know), [[dev-notes]] (notes about the code & design) and [[dev-plans]] (things we plan to add to the game). The plan is for each of these areas to evolve over time, as game development progresses.
 I thought I would use this area to explain a few things about the design of everything.
 
 1. I have had several people suggest I use a PHP framework such as Laravel or something similar.  While I would like to include that (both to benefit the game, and to provide experience for myself), my web host doesn't offer that feature. I know there are hosts out there that will do so for only be a few dollars a month, but that is still money I just don't have, to be spent on a project I (in all likelihood) won't finish.
