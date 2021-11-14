@@ -1,3 +1,17 @@
-### Trees ###
-Yes, there are currently 16 types of trees in the game. They are split into 4 categories (decidious, evergreen, fruit-bearing & magical) with 4 tree types each. For now, they are all treated the same. I haven't figured out the magic system for this game, but having trees (and plants) with magical elements may be helpful for that purpose. We can adjust them later anyway.
+### World Map Civilizations ###
+Non-player civilizations will be generated across the map. We have a lot of civilization types to include, some generally friendly, others hostile. Players will need to discover these civilizations and decide how to work with them. Some civilizations will have abilities beyond what the player can control; if they are hostile, that civilization may choose to attack the player for fair or unfair reasons. Other civilizations may be open to trade and be friendly. Civilization encounters should work as follows
+- Player sends an explorer or scout team to explore the land. They discover the civilization. Depending on the type found, there may be a chance that the scout(s) be killed or harmed (or may receive hospitality items for their journey home).
+- Player may send a formal ambassador party to meet with the civilization, gather information about them and begin negotiations. Such parties will usually include gifts for the civilization and sometimes items to trade (or open the door for trade).
+- If negotiations go well, the civilization may be willing / eager to trade goods, or request / offer military support, or even join your ranks. If they don't go well, trade may still be possible but at tougher exchange rates, or the civilization may choose to wage war with you; the survival of the ambassador party may be in question.
+- Players may choose to attack a civilization with their armies, even before sending an ambassador party.
 
+There will be many variables related to civilizations, some that the players can see, others will be unknowns
+- Hostility of the civilization to outsiders. Some may choose all-out war for any player entering their lands. Others may be happy to surrender to your kingdom.
+- Safety of the civilization. If other players / civilizations are threatening their existence, they will be open to more trade & military aid.
+- Result of negotiations and trades. Players who successfully negotiate will have friendlier times with the civilization
+- Demand of certain resources that civilization needs. Some magic-based civilizations will be craving certain resources. If they cannot trade for those (and know you have them), they may chose to take them by force.
+
+The size & strength of a civilization will vary. Some will occupy up to 10 tiles of the world map. Others will be only one block, or be abandoned, leaving only traces of their existence. Some will use only one square, but still be very powerful, possibly pulling resources from the surrounding lands. They may have active armies in various places (collecting resources) that can be encountered. It would be nice if there could be active combat action between non-player civilizations even before players begin appearing... but that could be difficult to achieve.
+
+### Localmap Gen - Trees ###
+Yes, there are currently 16 types of trees in the game. They are split into 4 categories (decidious, evergreen, fruit-bearing & magical) with 4 tree types each. For now, they are all treated the same. I haven't figured out the magic system for this game, but having trees (and plants) with magical elements may be helpful for that purpose. We can adjust them later anyway.
