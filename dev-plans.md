@@ -13,5 +13,13 @@ There will be many variables related to civilizations, some that the players can
 
 The size & strength of a civilization will vary. Some will occupy up to 10 tiles of the world map. Others will be only one block, or be abandoned, leaving only traces of their existence. Some will use only one square, but still be very powerful, possibly pulling resources from the surrounding lands. They may have active armies in various places (collecting resources) that can be encountered. It would be nice if there could be active combat action between non-player civilizations even before players begin appearing... but that could be difficult to achieve.
 
+
+### Land Acquisition ###
+All world map tiles will have an owner value (0 if not owned by anyone), meaning every player can acquire additional land on the map. Claiming additional land isn't very difficult (if there is nothing else claiming that land). Players can send a party of 4 workers to start a new colony at that location. The player will have to ensure that the tile remains functional (that the workers have food & shelter, at a minimum). Players will not be able to control the specific workings of that area directly; they will be able to send messengers to assign them work, or receive updates on the happenings of that location. If there is sufficient population in the remote land, they may send messengers if a major event happens (such as being attacked).
+
+Acquiring land that is already owned by another player / NPC is also possible, but the player must defeat all other workers in that land.
+
+Additional land ownership offers many advantages, including the potential to grow more population, get additional tasks done, acquire different sets of natural resources, etc. Players can set up regular resource transportation between multiple world map tiles, using each like a cog in a machine.
+
 ### Localmap Gen - Trees ###
 Yes, there are currently 16 types of trees in the game. They are split into 4 categories (decidious, evergreen, fruit-bearing & magical) with 4 tree types each. For now, they are all treated the same. I haven't figured out the magic system for this game, but having trees (and plants) with magical elements may be helpful for that purpose. We can adjust them later anyway.
