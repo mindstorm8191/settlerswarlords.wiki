@@ -29,5 +29,8 @@ It is possible for the king, while moving between tiles, to receive messengers a
 
 Protecting the king is critical for the survival of your kingdom. If the king piece is killed during combat, the player will lose the game. Your kingdom won't vanish right away; they will still continue to function like normal, but be without any leadership to manage troops or workers. With the King gone, loyalty to the Kingdom's cause will be severely reduced, encouraging those surviving workers to seek alliances elsewhere.
 
+### Player communication ###
+Players will be able to communicate with their neighbors in the game as much as they wish. However, doing so will require the use of messengers. The player will assign a worker as a messenger (or multiple as a party) to send the message to the other player. Their journey will be subject to the dangers of any other travelling worker. Other players will generally accept messengers from other players, but not always; Players may choose to kill messengers if sent, from specific or all players.
+
 ### Localmap Gen - Trees ###
 Yes, there are currently 16 types of trees in the game. They are split into 4 categories (decidious, evergreen, fruit-bearing & magical) with 4 tree types each. For now, they are all treated the same. I haven't figured out the magic system for this game, but having trees (and plants) with magical elements may be helpful for that purpose. We can adjust them later anyway.
