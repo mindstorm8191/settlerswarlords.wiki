@@ -34,5 +34,10 @@ Protecting the king is critical for the survival of your kingdom. If the king pi
 ### Player communication ###
 Players will be able to communicate with their neighbors in the game as much as they wish. However, doing so will require the use of messengers. The player will assign a worker as a messenger (or multiple as a party) to send the message to the other player. Their journey will be subject to the dangers of any other travelling worker. Other players will generally accept messengers from other players, but not always; Players may choose to kill messengers if sent, from specific or all players.
 
+### Spies ###
+Spies should be a tool in the game, that allows one player to view stats of another. Orchestrating spying operations should be dangerous for the spies, risking discovery by the other player, and certain death when found. Players should also have a means to increase protections against spying.
+
+Spies will have to infiltrate an opposing player's colony before discovering any information. Once a part of their colony, they can be tasked with gathering information on resource supplies, number of workers, army size, or current operating orders of troops. Spies may work alone or as a group. They will either remain infiltrated, passing messages to outsiders that can return with the information; or they can collect the information themselves and flee. Each task a spy takes has risk of being detected; some tasks have greater risk than others.
+
 ### Localmap Gen - Trees ###
-Yes, there are currently 16 types of trees in the game. They are split into 4 categories (decidious, evergreen, fruit-bearing & magical) with 4 tree types each. For now, they are all treated the same. I haven't figured out the magic system for this game, but having trees (and plants) with magical elements may be helpful for that purpose. We can adjust them later anyway.
+Yes, there are currently 16 types of trees in the game. They are split into 4 categories (deciduous, evergreen, fruit-bearing & magical) with 4 tree types each. For now, they are all treated the same. I haven't figured out the magic system for this game, but having trees (and plants) with magical elements may be helpful for that purpose. We can adjust them later anyway.
