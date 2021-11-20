@@ -50,3 +50,9 @@ I don't have any bushes made in the game yet, but would like to add them in some
 
 ### Trees ###
 Yes, there are currently 16 types of trees in the game. They are split into 4 categories (deciduous, evergreen, fruit-bearing & magical) with 4 tree types each. For now, they are all treated the same. I haven't figured out the magic system for this game, but having trees (and plants) with magical elements may be helpful for that purpose. We can adjust them later anyway.
+
+### Man-made land tiles ###
+Players will be able to create man-made land tiles. The first few of these will be gravel and wood planks, paving the way to sheltered spaces. Some technology processes will require properly sheltered areas, including a roof, walls, lighting, temperature and even humidity control. As tech improves, players will be able to build vertically, adding additional tiles above & below ground level.
+
+### Mining map ###
+Players who begin mining will gain access to an additional map. It will be 2D which shows the underground area vertically. Players will be challenged to move resources up & down this map, as well as provide lighting and safe structured spaces, all while digging through multiple rock types.
