@@ -39,5 +39,14 @@ Spies should be a tool in the game, that allows one player to view stats of anot
 
 Spies will have to infiltrate an opposing player's colony before discovering any information. Once a part of their colony, they can be tasked with gathering information on resource supplies, number of workers, army size, or current operating orders of troops. Spies may work alone or as a group. They will either remain infiltrated, passing messages to outsiders that can return with the information; or they can collect the information themselves and flee. Each task a spy takes has risk of being detected; some tasks have greater risk than others.
 
-### Localmap Gen - Trees ###
+### Localmap Gen ###
+Local maps are generated in much the same way as the worldmap, using the ClusterMap generator. The tile options are different here, and vary depending on what biome the map is made in. There are many possible tile choices generated naturally, and others that the player can create. These man-made tiles will not override the natural land tile, so after enough decay, that tile will turn back into the original land type.
+
+### Grasses ###
+There are (currently) 5 types of grasses that get generated. By clearing these grasses, players will find seeds to other plant types, which can be planted as well. Some plants will provide benefits to magical operations.
+
+### Bushes ###
+I don't have any bushes made in the game yet, but would like to add them in some way. Most bushes will prevent travel through that tile; all grasses and most trees will allow travel through them. Bushes should provide various specialty resources, including for magical operations.
+
+### Trees ###
 Yes, there are currently 16 types of trees in the game. They are split into 4 categories (deciduous, evergreen, fruit-bearing & magical) with 4 tree types each. For now, they are all treated the same. I haven't figured out the magic system for this game, but having trees (and plants) with magical elements may be helpful for that purpose. We can adjust them later anyway.
